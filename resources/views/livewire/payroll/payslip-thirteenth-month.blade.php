@@ -7,7 +7,7 @@
         @endforeach
     </select>
      @if($e)
-        <div class="payslipBorder" style = "border:none;padding: 12px 64px;">
+        <div class="payslipBorder" style = "border:none;padding: 12px 24px;">
 
             <table border=1 style="font-family: Helvetica, Arial, sans-serif; width: 100%; border: 1px solid black;">
                 <tr>
@@ -19,8 +19,8 @@
                 </tr>
                 <tr>
                     
-                    <td style="padding-left:24px;" > {{$e->emp_name }} </td>
-                    <td></td>
+                    <td colspan=2 style="padding-left:24px;" > {{$e->emp_name }} </td>
+                   
                 </tr>
                  <tr>
                     <td style="text-align:right;">Net Pay : </td>
@@ -37,8 +37,8 @@
                 </tr>
                 <tr>
                     
-                    <td style="padding-left:24px;font-weight: bold;" > {{$e->label }} </td>
-                    <td></td>
+                    <td colspan=2  style="padding-left:24px;font-weight: bold;" > {{$e->label }} </td>
+                    
                 </tr>
                
                 <tr>
