@@ -8,6 +8,9 @@
     </select>
      @if($e)
 
+        <div style="width:100%">
+            <img style="margin: 24px auto; width : 256px" src="{{ asset('/public/images/sad.jpg') }}" alt="">
+        <div>
         <!-- <div class="payslipBorder" style = "border:none;padding: 12px 12px;">
 
             <table border=1 style="font-family: Helvetica, Arial, sans-serif; width: 100%; border: 1px solid black;">
