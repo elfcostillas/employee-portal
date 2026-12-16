@@ -9,7 +9,7 @@
      @if($e)
 
         <div style="width:100%">
-            <img style="margin: 24px auto; width : 384px" src="{{ asset('/public/images/sad.jpg') }}" alt="">
+            <img style="margin: 24px auto; width : 384px" src="{{ asset('/public/images/sandaleee.png') }}" alt="">
         <div>
         <!-- <div class="payslipBorder" style = "border:none;padding: 12px 12px;">
 
