@@ -7,7 +7,8 @@
         @endforeach
     </select>
      @if($e)
-        <div class="payslipBorder" style = "border:none;padding: 12px 12px;">
+
+        <!-- <div class="payslipBorder" style = "border:none;padding: 12px 12px;">
 
             <table border=1 style="font-family: Helvetica, Arial, sans-serif; width: 100%; border: 1px solid black;">
                 <tr>
@@ -51,7 +52,7 @@
             </table>
             
             
-        </div>
+        </div> -->
      @endif
 </div>
 
