@@ -89,4 +89,35 @@ class PayrollPeriodRepository
                 ->get();
     }
 
+    public function get_posted_13monthmonth()
+    {
+        $result = DB::connection('hris')
+                ->table('thirteenth_month')
+                ->where('biometric_id',Auth::user()->biometric_id)
+                ->where('stat','POSTED')
+                ->select(DB::raw("concat(IF(semi_annual =1 ,'December - April', 'May - November'),' ',pyear) as label,concat(semi_annual,'-',pyear) as label_value,semi_annual,pyear"))
+                ->get();
+
+        return $result;
+    }
+
+    public function get_posted_13monthmonth_period($semi_annual,$pyear)
+    {
+        $result = DB::connection('hris')
+                ->table('thirteenth_month')
+                ->join('employees','employees.biometric_id','=','thirteenth_month.biometric_id')
+                ->where('thirteenth_month.biometric_id',Auth::user()->biometric_id)
+                ->where('stat','POSTED')
+                ->where('semi_annual',$semi_annual)
+                ->where('pyear',$pyear)
+                ->select(DB::raw("
+                    concat(IF(semi_annual =1 ,'December - April', 'May - November'),' ',pyear) as label,concat(semi_annual,'-',pyear) as label_value,semi_annual,pyear,
+                    concat(ifnull(employees.lastname,''),', ',IFNULL(employees.firstname,''),' ',IFNULL(employees.middlename,''),' ',IFNULL(employees.suffixname,'')) as emp_name,
+                    gross_pay,net_pay
+                "))
+                ->first();
+
+        return $result;
+    }
+
 }

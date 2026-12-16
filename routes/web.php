@@ -20,6 +20,7 @@ use App\Livewire\Loans\CompanyLoan;
 use App\Livewire\Loans\GovernmentLoan;
 use App\Livewire\Loans\ViewLoan;
 use App\Livewire\Payroll\Payslip;
+use App\Livewire\Payroll\PayslipThirteenthMonth;
 use App\Livewire\UserManagement\MainComponent as UserManagementMainComponent;
 use Illuminate\Support\Facades\Route;
 use Livewire\Livewire;
@@ -104,6 +105,10 @@ Route::middleware([
     Route::prefix('payroll')->group(function(){
         Route::prefix('payslip')->group(function(){
             Route::get('/',Payslip::class);
+        });
+
+        Route::prefix('payslip-13th-month')->group(function(){
+            Route::get('/',PayslipThirteenthMonth::class);
         });
 
         Route::prefix('gov-loans')->group(function(){
