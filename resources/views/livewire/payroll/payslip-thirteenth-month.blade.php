@@ -7,9 +7,21 @@
         @endforeach
     </select>
      @if($e)
+        <?php
+            $meme = [
+                1 => "sad.jpg",
+                2 => "sandaleee.png",
+                3 => "anya.jpg"
+            ];
+
+            $randomIndex = rand(1,3);
+
+            // dd($meme[$randomIndex])
+            
+        ?>
 
         <div style="width:100%">
-            <img style="margin: 24px auto; width : 384px" src="{{ asset('/public/images/sandaleee.png') }}" alt="">
+            <img style="margin: 24px auto; width : 384px" src="{{ asset('/public/images/' . $meme[$randomIndex]) }}" alt="">
         <div>
         <!-- <div class="payslipBorder" style = "border:none;padding: 12px 12px;">
 
