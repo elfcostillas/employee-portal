@@ -22,7 +22,10 @@
                     <td colspan=2 style="padding-left:24px;" > {{$e->emp_name }} </td>
                    
                 </tr>
-                 <tr>
+                <tr>
+                    <td colSpan="2" style="text-align: center;font-weight: bold;"> &nbsp;</td>
+                </tr>
+                <tr>
                     <td style="text-align:right;">Net Pay : </td>
                     <td> </td>
                 </tr>
