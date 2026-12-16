@@ -18,13 +18,10 @@
                     <td colSpan="2" style="text-align: center;font-weight: bold;"> 13th Month Pay </td>
                 </tr>
                 <tr>
-                    <td style="text-align:right;">Net Pay : </td>
-                    <td> </td>
+                    <td colSpan="2" style="text-align: center;font-weight: bold;"> &nbsp;</td>
                 </tr>
                 <tr>
-                    
                     <td colspan=2 style="padding-left:18px;" > {{$e->emp_name }} </td>
-                   
                 </tr>
                 <tr>
                     <td colSpan="2" style="text-align: center;font-weight: bold;"> &nbsp;</td>
